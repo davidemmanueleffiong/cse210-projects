@@ -8,5 +8,15 @@
     "ActivityName": "Reflection Activity",
     "CompletedAt": "2026-12-01T10:12:58.3735567+01:00",
     "DurationInSeconds": 8
+  },
+  {
+    "ActivityName": "Reflection Activity",
+    "CompletedAt": "2026-12-06T10:51:04.9076753+01:00",
+    "DurationInSeconds": 60
+  },
+  {
+    "ActivityName": "Breathing Activity",
+    "CompletedAt": "2026-12-06T10:53:32.8124397+01:00",
+    "DurationInSeconds": 120
   }
 ]
